@@ -1,68 +1,70 @@
-🏠 Interior Design Studio
+# Getting Started with Create React App
 
-Interior Design Studio is a React-based web application that leverages a CLIP-powered AI processor to generate unique room designs, analyze existing layouts, and deliver personalized style suggestions.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-✨ Key Features
+## Available Scripts
 
-🎨 AI-Generated Designs with CLIP – Harnesses a CLIP-based model to understand text prompts and produce realistic, style-consistent room designs.
+In the project directory, you can run:
 
-🛋 Room Layout Analysis – Upload an image of your space (JPG, PNG, WebP, or AVIF up to 5MB) and receive AI-powered furniture arrangement recommendations.
+### `npm start`
 
-⚙️ Adjustable Design Parameters – Fine-tune style adherence, detail level, and output quantity to match your preferences.
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-📐 Prebuilt Design Presets – Jump-start inspiration with ready-to-use styles like Modern Living Room, Cozy Bedroom, Rustic Kitchen, and more.
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-💡 Intelligent Suggestions – Discover curated ideas for room types, design styles, colors, and materials.
+### `npm test`
 
-⬇️ Easy Downloads – Save generated designs to your device instantly.
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-🛠 Tech Stack
+### `npm run build`
 
-Frontend: React, Axios, Tailwind CSS, React Spinners
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-AI Processing: CLIP-based model for prompt-to-image generation and analysis
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-State Management: React Hooks (useState, useEffect)
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-Backend API: Accepts text prompts and image uploads for AI processing
+### `npm run eject`
 
-File Handling: Supports JPG, PNG, WebP, AVIF (max 5MB)
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-🚀 Getting Started
-1️⃣ Clone the Repository
-git clone https://github.com/yourusername/interior-design-studio.git
-cd interior-design-studio
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-2️⃣ Install Dependencies
-npm install
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-3️⃣ Configure the API Endpoint
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-Create a .env file in the project root:
+## Learn More
 
-REACT_APP_API_URL=https://your-api-endpoint.com
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-4️⃣ Start the Development Server
-npm start
+To learn React, check out the [React documentation](https://reactjs.org/).
 
+### Code Splitting
 
-Your app will be available at http://localhost:3000.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-📸 How to Use
+### Analyzing the Bundle Size
 
-Upload a Room Image (optional) for layout analysis.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-Enter a Prompt or choose from prebuilt design presets.
+### Making a Progressive Web App
 
-Adjust Settings for quality, detail, and number of outputs.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-Generate Designs and review AI-enhanced concepts.
+### Advanced Configuration
 
-Download the designs you love.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-🧪 Running Tests
-npm test
+### Deployment
 
-📄 License
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-This project is licensed under the MIT License – see the LICENSE file for details.
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
